@@ -1,0 +1,80 @@
+/* ============================ */
+/* 🎨 Estilos del formulario login original */
+/* ============================ */
+
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* Contenedor del formulario (cuadro blanco antes) */
+.container {
+  background: rgba(255, 255, 255, 0.15); /* 🔹 semitransparente */
+  backdrop-filter: blur(10px); /* 🔹 efecto vidrio */
+  border-radius: 10px;
+  padding: 40px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  color: #fff; /* 🔹 texto blanco */
+  z-index: 1; /* sobre el fondo animado */
+}
+
+/* Logo */
+.container img {
+  width: 100px;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+.container input {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+/* Botón */
+.container button {
+  width: 100%;
+  padding: 10px;
+  background: rgba(0, 0, 0, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #fff;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.container button:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* ============================ */
+/* 🚀 Fondo animado con canvas */
+/* ============================ */
+
+body {
+  background: #000;
+  width: 100vw;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+canvas {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1; /* el canvas se mantiene detrás del formulario */
+}
